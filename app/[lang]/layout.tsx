@@ -10,10 +10,10 @@ export default function LangLayout({ children, params }: { children: React.React
   const activeLang = lang as Language;
 
   return (
-    <div dir={isRtl(activeLang) ? 'rtl' : 'ltr'} className="min-h-screen">
-      <header className="fixed inset-x-0 top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <div dir={isRtl(activeLang) ? 'rtl' : 'ltr'} className="min-h-screen bg-slate-950 text-slate-100">
+      <header className="fixed inset-x-0 top-0 z-30 border-b border-slate-800 bg-slate-950/95 backdrop-blur">
         <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-3">
-          <Link href={`/${activeLang}`} className="text-lg font-bold tracking-tight text-slate-900">
+          <Link href={`/${activeLang}`} className="text-lg font-bold tracking-tight text-white">
             VTour
           </Link>
           <LanguageSwitcher currentLang={activeLang} />

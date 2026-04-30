@@ -17,8 +17,8 @@ export default function LanguageSwitcher({ currentLang }: { currentLang: Languag
           href={`/${lang}${pathWithoutLang === '/' ? '' : pathWithoutLang}`}
           className={`rounded-md border px-2 py-1 transition ${
             currentLang === lang
-              ? 'border-slate-900 bg-slate-900 text-white'
-              : 'border-slate-300 bg-white text-slate-700 hover:border-slate-500'
+              ? 'border-emerald-400 bg-emerald-400 text-slate-950'
+              : 'border-slate-700 bg-slate-900 text-slate-300 hover:border-slate-500 hover:text-white'
           }`}
         >
           {lang.toUpperCase()}
