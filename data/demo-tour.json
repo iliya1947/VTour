@@ -1,0 +1,38 @@
+{
+  "default": {
+    "firstScene": "room1",
+    "author": "VTour",
+    "sceneFadeDuration": 900,
+    "autoLoad": true,
+    "showControls": true,
+    "compass": false
+  },
+  "scenes": {
+    "room1": {
+      "title": "room1",
+      "panorama": "/panos/room1.jpg",
+      "hotSpots": [
+        {
+          "pitch": -2,
+          "yaw": 35,
+          "type": "scene",
+          "text": "Go to room2",
+          "sceneId": "room2"
+        }
+      ]
+    },
+    "room2": {
+      "title": "room2",
+      "panorama": "/panos/room2.jpg",
+      "hotSpots": [
+        {
+          "pitch": -3,
+          "yaw": -40,
+          "type": "scene",
+          "text": "Back to room1",
+          "sceneId": "room1"
+        }
+      ]
+    }
+  }
+}
