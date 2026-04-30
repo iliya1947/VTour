@@ -8,9 +8,17 @@ export default function TourPage({ params }: { params: { lang: string; id: strin
   const t = getDictionary(params.lang);
 
   return (
-    <section className="space-y-4">
-      <h1 className="text-2xl font-bold text-slate-900">{t.viewDemo}</h1>
-      <PanoramaViewer config={demoTour} loadingLabel={t.loading} roomLabel={t.roomLabel} lang={params.lang as any} />
+    <section>
+      <PanoramaViewer
+        config={demoTour}
+        loadingLabel={t.loading}
+        roomLabel={t.roomLabel}
+        lang={params.lang as any}
+        hintLabel={t.hint}
+        contactLabel={t.contact}
+        callLabel={t.call}
+        fullscreenLabel={t.fullscreen}
+      />
     </section>
   );
 }
