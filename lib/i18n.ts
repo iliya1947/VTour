@@ -13,7 +13,11 @@ export const dictionary = {
     loading: 'טוען סיור...',
     hint: 'לחצו על הנקודות כדי לעבור בין חללים',
     call: 'התקשר',
-    fullscreen: 'מסך מלא'
+    fullscreen: 'מסך מלא',
+    viewTour: 'לצפייה בסיור',
+    noData: 'כרגע אין נכסים להצגה',
+    catalogTitle: 'קטלוג דירות לסיור וירטואלי',
+    catalogSubtitle: 'בחרו נכס כדי לפתוח סיור 360° אינטראקטיבי'
   },
   en: {
     title: 'Virtual 360° Real Estate Tours',
@@ -24,7 +28,11 @@ export const dictionary = {
     loading: 'Loading tour...',
     hint: 'Tap the hotspots to move around',
     call: 'Call',
-    fullscreen: 'Fullscreen'
+    fullscreen: 'Fullscreen',
+    viewTour: 'View Tour',
+    noData: 'No listings available right now',
+    catalogTitle: 'Apartments with Virtual Tours',
+    catalogSubtitle: 'Browse available homes and open an interactive 360° tour'
   },
   ru: {
     title: 'Виртуальные 360° туры недвижимости',
@@ -35,7 +43,11 @@ export const dictionary = {
     loading: 'Загрузка тура...',
     hint: 'Нажмите на точки, чтобы перемещаться',
     call: 'Позвонить',
-    fullscreen: 'Полный экран'
+    fullscreen: 'Полный экран',
+    viewTour: 'Смотреть тур',
+    noData: 'Список объектов пока пуст',
+    catalogTitle: 'Каталог квартир с виртуальными турами',
+    catalogSubtitle: 'Выберите объект и откройте интерактивный 360° тур'
   }
 };
 

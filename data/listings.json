@@ -1,0 +1,35 @@
+[
+  {
+    "id": "t52v7p",
+    "title": {
+      "he": "דירת פרימיום בנמל תל אביב",
+      "en": "Premium Apartment in Tel Aviv Port",
+      "ru": "Премиальные апартаменты в порту Тель-Авива"
+    },
+    "price": 12400000,
+    "city": "Tel Aviv",
+    "preview": "/panos/room1.jpg"
+  },
+  {
+    "id": "h83m2q",
+    "title": {
+      "he": "לופט מודרני בירושלים",
+      "en": "Modern Loft in Jerusalem",
+      "ru": "Современный лофт в Иерусалиме"
+    },
+    "price": 7350000,
+    "city": "Jerusalem",
+    "preview": "/panos/room2.jpg"
+  },
+  {
+    "id": "k41r9n",
+    "title": {
+      "he": "פנטהאוז עם נוף לים בחיפה",
+      "en": "Sea View Penthouse in Haifa",
+      "ru": "Пентхаус с видом на море в Хайфе"
+    },
+    "price": 6890000,
+    "city": "Haifa",
+    "preview": "/panos/room1.jpg"
+  }
+]
